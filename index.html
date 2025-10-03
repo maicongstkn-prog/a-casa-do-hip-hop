@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<!-- cspell:disable -->
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- cspell:disable-next-line -->
+    <title>Casa do Hip Hop Brazlândia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Sidebar Flutuante -->
+    <nav id="sidebar">
+        <ul>
+            <li><a href="#hero" class="nav-link" data-section="hero" aria-label="Início"><i class="fas fa-home"></i></a></li>
+            <li><a href="#oficinas" class="nav-link" data-section="oficinas" aria-label="Oficinas"><i class="fas fa-tools"></i></a></li>
+            <li><a href="#galeria" class="nav-link" data-section="galeria" aria-label="Galeria" title="Galeria"><i class="fas fa-images"></i></a></li>
+            <li><a href="#agenda" class="nav-link" data-section="agenda" aria-label="Agenda"><i class="fas fa-calendar-alt"></i></a></li>
+            <li><a href="#contato" class="nav-link" data-section="contato" aria-label="Contato" title="Contato"><i class="fas fa-envelope"></i></a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <img src="logos e papeis de parede/logo.png" alt="Casa do Hip Hop Brazlândia" class="hero-logo">
+            <a href="#oficinas" class="scroll-btn">↓</a>
+        </div>
+    </section>
+
+    <!-- Oficinas Section -->
+    <section id="oficinas">
+        <h2>Oficinas</h2>
+        <div class="oficinas-container">
+            <div class="card card-mic">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <i class="fas fa-microphone"></i>
+                        <h3>MC/Rap</h3>
+                    </div>
+                    <div class="card-back">
+                        <div class="professor-info">
+                            <img src="logos e papeis de parede/logo.png" alt="João Silva" class="professor-photo">
+                            <h4>João Silva</h4>
+                        </div>
+                        <p>Aprenda a escrever e performar rap, desenvolvendo sua voz e criatividade.</p>
+                        <button type="button" class="btn-inscrever">Inscrever-se</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-dj">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <i class="fas fa-record-vinyl"></i>
+                        <h3>DJ</h3>
+                    </div>
+                    <div class="card-back">
+                        <div class="professor-info">
+                            <img src="logos e papeis de parede/logo.png" alt="Maria Santos" class="professor-photo">
+                            <h4>Maria Santos</h4>
+                        </div>
+                        <p>Domine as técnicas de mixagem e produção musical com equipamentos profissionais.</p>
+                        <button type="button" class="btn-inscrever">Inscrever-se</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-break">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <i class="fas fa-running"></i>
+                        <h3>Breakdance</h3>
+                    </div>
+                    <div class="card-back">
+                        <div class="professor-info">
+                            <img src="logos e papeis de parede/logo.png" alt="Pedro Lima" class="professor-photo">
+                            <h4>Pedro Lima</h4>
+                        </div>
+                        <p>Aprenda movimentos de breakdance, expressão corporal e dança urbana.</p>
+                        <button type="button" class="btn-inscrever">Inscrever-se</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-grafite">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <i class="fas fa-spray-can"></i>
+                        <h3>Grafite</h3>
+                    </div>
+                    <div class="card-back">
+                        <div class="professor-info">
+                            <img src="logos e papeis de parede/logo.png" alt="Ana Costa" class="professor-photo">
+                            <h4>Ana Costa</h4>
+                        </div>
+                        <p>Explore a arte do grafite, técnicas de spray e expressão visual urbana.</p>
+                        <button type="button" class="btn-inscrever">Inscrever-se</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria Section -->
+    <section id="galeria">
+        <h2>Galeria</h2>
+        <div class="galeria-container">
+            <div class="carousel" id="carousel1">
+                <div class="carousel-inner">
+                    <img src="fotos dos eventos/1ff5a07f477f982e18572937f550e79f.jpg" alt="Evento 1">
+                    <img src="fotos dos eventos/4b230fd15f2a1c9adfaf6ea5e088f383.jpg" alt="Evento 2">
+                    <img src="fotos dos eventos/4e122a7dd87d96639ae0bf074b5d4895.jpg" alt="Evento 3">
+                </div>
+                <button class="prev" type="button">&lt;</button>
+                <button class="next" type="button">&gt;</button>
+            </div>
+            <div class="carousel" id="carousel2">
+                <div class="carousel-inner">
+                    <img src="fotos dos eventos/816d85eeee2ec89f491bc571d49a4536.jpg" alt="Evento 4">
+                    <img src="fotos dos eventos/9c18c40f177378a3aa50365d893e8c6f.jpg" alt="Evento 5">
+                    <img src="fotos dos eventos/aff95d26b4402fd23839157f746afac7.jpg" alt="Evento 6">
+                </div>
+                <button class="prev" type="button">&lt;</button>
+                <button class="next" type="button">&gt;</button>
+            </div>
+            <div class="carousel" id="carousel3">
+                <div class="carousel-inner">
+                    <img src="fotos dos eventos/c3a2134be1b84a152c340b211a062ca1.jpg" alt="Evento 7">
+                    <img src="fotos dos eventos/ca057c30250013986864c059e836189c.jpg" alt="Evento 8">
+                    <img src="fotos dos eventos/d6f4bb8a014775714dfc4954abcd6cdc.jpg" alt="Evento 9">
+                </div>
+                <button class="prev" type="button">&lt;</button>
+                <button class="next" type="button">&gt;</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agenda Section -->
+    <section id="agenda">
+        <h2>Agenda</h2>
+        <div class="agenda-container">
+            <div class="evento">
+                <h3>Oficina de Rap</h3>
+                <p>Data: 15/10/2025</p>
+                <p>Horário: 14:00 - 16:00</p>
+                <button type="button">Quero participar</button>
+            </div>
+            <div class="evento">
+                <h3>Sarau Hip Hop</h3>
+                <p>Data: 20/10/2025</p>
+                <p>Horário: 19:00 - 22:00</p>
+                <button type="button">Quero participar</button>
+            </div>
+            <div class="evento">
+                <h3>Workshop de Grafite</h3>
+                <p>Data: 25/10/2025</p>
+                <p>Horário: 10:00 - 12:00</p>
+                <button type="button">Quero participar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato">
+        <h2>Contato</h2>
+        <div class="contato-container">
+            <form id="contact-form">
+                <input type="text" name="nome" placeholder="Nome" required>
+                <input type="email" name="email" placeholder="E-mail" required>
+                <textarea name="mensagem" placeholder="Mensagem" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+            <div class="contato-info">
+                <p><strong>Endereço:</strong> Quadra 35 conj. H Loja 01 - Brazlândia/DF</p>
+                <a href="https://instagram.com/casadohiphopbrazlandia" target="_blank" rel="noopener noreferrer">Instagram Oficial</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+      <p>&copy; 2025 Casa do Hip Hop Brazlândia</p>
+
+      <div class="social-3d">
+        <ul>
+          <li>
+            <a href="https://instagram.com/casadohiphopbrazlandia" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span class="fa-brands fa-instagram"></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span class="fa-brands fa-whatsapp"></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span class="fa-brands fa-facebook"></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter" title="Twitter">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span class="fa-brands fa-x-twitter"></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
